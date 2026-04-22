@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRA CỨU ĐIỂM KỲ THI THỬ TUYỂN SINH 10 2026-2027</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .responsive-table {
+            width: 100%;
+            border-collapse: collapse;
+            overflow-x: auto;
+            display: block;
+        }
+
+        .responsive-table th,
+        .responsive-table td {
+            padding: 8px;
+            border: 1px solid #ccc;
+            text-align: center;
+            white-space: nowrap;
+        }
+
+        @media (max-width: 768px) {
+            .responsive-table th,
+            .responsive-table td {
+                font-size: 13px;
+                padding: 6px;
+            }
+        }
+
+        .group-code {
+            margin-top: 20px;
+        }
+
+        .group-code h2 {
+            margin-bottom: 10px;
+        }
+
+        /* Input bổ sung cho Số điện thoại */
+        #phoneInput {
+            width: 100%;
+            max-width: 400px;
+            padding: 12px;
+            font-size: 16px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+            margin-bottom: 12px;
+        }
+        #phoneInput:focus {
+            border-color: #0f62fe;
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="side-images">
+        <img src="ảnh thi bên trái.png" alt="Ảnh bên trái" class="side-img left-img">
+        <img src="ảnh thi bên phải.png" alt="Ảnh bên phải" class="side-img right-img">
+    </div>
+
+    <div class="container">
+        <div class="logo-container">
+            <img src="Untitled-1-08.png" alt="NQH Logo" class="logo">
+        </div>
+        <h1>TRA CỨU ĐIỂM KỲ THI THỬ TUYỂN SINH 10 2026-2027</h1>
+        
+        <div class="search-container" style="display: flex; flex-direction: column; align-items: center;">
+            <input type="text" id="sbdInput" placeholder="Nhập số báo danh">
+            <input type="text" id="phoneInput" placeholder="Nhập số điện thoại">
+            <button id="searchBtn">TRA CỨU</button>
+        </div>
+
+        <div id="resultContainer">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
